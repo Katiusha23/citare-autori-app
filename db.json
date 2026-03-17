@@ -1,0 +1,20 @@
+{
+  "quotes": [
+    {
+      "id": "2",
+      "author": "Einstein",
+      "quote": "Imagination is more important than knowledge!!!."
+    },
+    {
+      "id": "3",
+      "author": "Lao Tzu",
+      "quote": "To the mind that is still, the whole universe surrenders."
+    },
+    {
+      "id": "4",
+      "author": "test",
+      "quote": "test2!!"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
